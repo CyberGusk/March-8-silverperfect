@@ -3,7 +3,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Хайрт Силверперфектэд Зориулсан',
+  title: 'Хайрт Мөнгөнтөгсөд Зориулсан',
   description: 'Мартын 8-нд зориулсан дижитал мэндчилгээ',
 };
 

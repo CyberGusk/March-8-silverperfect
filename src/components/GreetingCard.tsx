@@ -1,17 +1,15 @@
 
 "use client";
 
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card } from '@/components/ui/card';
 import { Heart, Flower, Sparkles } from 'lucide-react';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
 
 export function GreetingCard() {
-  const [message, setMessage] = useState("Энэхүү баярт өдрийн мэндийг хайрт Силверперфект чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.");
-  const [imageUrl, setImageUrl] = useState(PlaceHolderImages.find(img => img.id === 'silver-perfect-photo')?.imageUrl || "");
+  const message = "Энэхүү баярт өдрийн мэндийг хайрт Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.";
+  const imageUrl = PlaceHolderImages.find(img => img.id === 'silver-perfect-photo')?.imageUrl || "";
 
   return (
     <div className="w-full max-w-4xl mx-auto px-4 py-12 relative z-10 flex flex-col items-center gap-8">
@@ -20,7 +18,7 @@ export function GreetingCard() {
           Олон улсын эмэгтэйчүүдийн эрхийг хамгаалах өдөр
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground font-medium italic">
-          Хайрт Силверперфектэд зориулав
+          Хайрт Мөнгөнтөгсөд зориулав
         </p>
       </div>
 
@@ -30,7 +28,7 @@ export function GreetingCard() {
           <div className="relative w-full md:w-1/2 min-h-[300px] md:min-h-full overflow-hidden group">
             <Image
               src={imageUrl}
-              alt="Silverperfect"
+              alt="Munguntugs"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               priority
@@ -70,36 +68,6 @@ export function GreetingCard() {
           </div>
         </div>
       </Card>
-
-      {/* Editor Controls */}
-      <div className="w-full max-w-2xl bg-white/50 backdrop-blur-md p-6 rounded-2xl border border-primary/10 shadow-lg space-y-6 animate-in slide-in-from-bottom duration-1000 delay-500">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <h2 className="text-lg font-headline font-semibold text-primary flex items-center gap-2">
-            Мэндчилгээг өөрчлөх
-          </h2>
-        </div>
-        
-        <div className="grid gap-6 md:grid-cols-2">
-          <div className="space-y-2">
-            <Label className="text-sm">Зургийн холбоос (URL):</Label>
-            <Input 
-              value={imageUrl} 
-              onChange={(e) => setImageUrl(e.target.value)}
-              placeholder="Зургийн хаягаа оруулна уу..."
-              className="bg-white/50 border-primary/20"
-            />
-          </div>
-          <div className="space-y-2">
-            <Label className="text-sm">Зурвас:</Label>
-            <Input 
-              value={message} 
-              onChange={(e) => setMessage(e.target.value)}
-              placeholder="Зурвасаа бичнэ үү..."
-              className="bg-white/50 border-primary/20"
-            />
-          </div>
-        </div>
-      </div>
     </div>
   );
 }

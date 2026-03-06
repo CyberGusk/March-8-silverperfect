@@ -16,7 +16,7 @@ export default function Home() {
       
       <footer className="fixed bottom-4 left-0 w-full text-center z-20">
         <p className="text-xs text-muted-foreground/60 font-medium">
-          Мартын 8 - Хайрт Силверперфектэд зориулан бүтээв
+          Мартын 8 - Хайрт Мөнгөнтөгсөд зориулан бүтээв
         </p>
       </footer>
     </main>
