@@ -5,7 +5,6 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
-import { PoeticAssistant } from './PoeticAssistant';
 import { Heart, Flower, Sparkles } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -76,10 +75,8 @@ export function GreetingCard() {
       <div className="w-full max-w-2xl bg-white/50 backdrop-blur-md p-6 rounded-2xl border border-primary/10 shadow-lg space-y-6 animate-in slide-in-from-bottom duration-1000 delay-500">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <h2 className="text-lg font-headline font-semibold text-primary flex items-center gap-2">
-            <Sparkles className="w-4 h-4" />
             Мэндчилгээг өөрчлөх
           </h2>
-          <PoeticAssistant onPhraseSelected={setMessage} />
         </div>
         
         <div className="grid gap-6 md:grid-cols-2">
