@@ -50,9 +50,9 @@ export function GreetingCard() {
               </div>
               
               <div className="relative">
-                <p className="text-xl md:text-2xl font-headline leading-loose text-foreground/90 animate-in fade-in duration-1000 delay-500">
+                <p className="text-xl md:text-2xl font-headline leading-loose text-foreground/90 animate-in fade-in duration-1000 delay-500 whitespace-pre-wrap">
                   Энэхүү баярт өдрийн мэндийг Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.
-                  <br /><br />
+                  {"\n\n"}
                   Чамайг үүрд хайрлах нэгнээс.
                 </p>
               </div>
