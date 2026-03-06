@@ -1,5 +1,17 @@
-# Firebase Studio
+# Мартын 8 - Мөнгөнтөгсөд Зориулсан
 
-This is a NextJS starter in Firebase Studio.
+Энэхүү аппликейшн нь Мөнгөнтөгсөд зориулсан дижитал мэндчилгээний хуудас юм.
 
-To get started, take a look at src/app/page.tsx.
+## Repository
+[https://github.com/CyberGusk/March-8-silverperfect.git](https://github.com/CyberGusk/March-8-silverperfect.git)
+
+## Технологийн стек
+- Next.js 15 (App Router)
+- React
+- Tailwind CSS
+- Lucide Icons
+- ShadCN UI
+
+## Эхлүүлэх
+1. `npm install`
+2. `npm run dev`
