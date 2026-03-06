@@ -7,7 +7,6 @@ import { Card } from '@/components/ui/card';
 import { Heart, Flower } from 'lucide-react';
 
 export function GreetingCard() {
-  const message = "Энэхүү баярт өдрийн мэндийг Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.";
   const imageUrl = PlaceHolderImages.find(img => img.id === 'silver-perfect-photo')?.imageUrl || "";
 
   return (
@@ -40,7 +39,7 @@ export function GreetingCard() {
           </div>
 
           {/* Content Side */}
-          <div className="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center items-center text-center space-y-8 bg-pale-blush relative">
+          <div className="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center items-center text-center space-y-8 bg-white/40 relative">
             <div className="absolute top-4 right-4 text-primary/20">
               <Flower size={48} />
             </div>
@@ -52,14 +51,7 @@ export function GreetingCard() {
               
               <div className="relative">
                 <p className="text-xl md:text-2xl font-headline leading-loose text-foreground/90 animate-in fade-in duration-1000 delay-500">
-                  {message}
-                </p>
-              </div>
-
-              <div className="pt-8 flex flex-col items-center gap-4">
-                <div className="h-px w-24 bg-primary/20" />
-                <p className="text-sm font-medium text-muted-foreground uppercase tracking-widest">
-                  Үүрд хайрлах нэгнээс нь
+                  Чамайг үүрд хайрлах нэгнээс.
                 </p>
               </div>
             </div>
