@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "silver-perfect-photo",
+      "description": "A beautiful and artistic portrait representing the loved one",
+      "imageUrl": "https://picsum.photos/seed/love7/1200/800",
+      "imageHint": "beautiful woman portrait"
+    },
+    {
+      "id": "flower-decoration",
+      "description": "Soft pink flowers for decoration",
+      "imageUrl": "https://picsum.photos/seed/flowers1/600/400",
+      "imageHint": "pink flowers"
+    }
+  ]
+}
