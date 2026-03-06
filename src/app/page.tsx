@@ -1,4 +1,3 @@
-
 import { FallingParticles } from "@/components/FallingParticles";
 import { GreetingCard } from "@/components/GreetingCard";
 
@@ -16,7 +15,7 @@ export default function Home() {
       
       <footer className="fixed bottom-4 left-0 w-full text-center z-20">
         <p className="text-xs text-muted-foreground/60 font-medium">
-          Мартын 8 - Мөнгөнтөгсөд зориулан бүтээв
+          Made by: Gusk
         </p>
       </footer>
     </main>
