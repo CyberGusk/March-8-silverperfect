@@ -1,11 +1,10 @@
-
 "use client";
 
 import React from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card } from '@/components/ui/card';
-import { Heart, Flower, Sparkles } from 'lucide-react';
+import { Heart, Flower } from 'lucide-react';
 
 export function GreetingCard() {
   const message = "Энэхүү баярт өдрийн мэндийг Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.";
@@ -36,7 +35,6 @@ export function GreetingCard() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent" />
             <div className="absolute bottom-4 left-4 flex gap-2">
-              <Sparkles className="text-white/80 w-5 h-5 animate-pulse" />
               <Heart className="text-white/80 w-5 h-5 animate-bounce delay-75" />
             </div>
           </div>
