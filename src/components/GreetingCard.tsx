@@ -8,7 +8,7 @@ import { Card } from '@/components/ui/card';
 import { Heart, Flower, Sparkles } from 'lucide-react';
 
 export function GreetingCard() {
-  const message = "Энэхүү баярт өдрийн мэндийг хайрт Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.";
+  const message = "Энэхүү баярт өдрийн мэндийг Мөнгөнтөгс чамдаа хүргэе. Чи минь миний амьдралын хамгийн тод гэрэл, хамгийн нандин эрдэнэ билээ.";
   const imageUrl = PlaceHolderImages.find(img => img.id === 'silver-perfect-photo')?.imageUrl || "";
 
   return (
@@ -18,7 +18,7 @@ export function GreetingCard() {
           Олон улсын эмэгтэйчүүдийн эрхийг хамгаалах өдөр
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground font-medium italic">
-          Хайрт Мөнгөнтөгсөд зориулав
+          Мөнгөнтөгсөд зориулав
         </p>
       </div>
 
@@ -32,7 +32,7 @@ export function GreetingCard() {
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               priority
-              data-ai-hint="beautiful woman portrait"
+              data-ai-hint="cat sunglasses"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent" />
             <div className="absolute bottom-4 left-4 flex gap-2">

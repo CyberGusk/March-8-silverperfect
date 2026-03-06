@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "silver-perfect-photo",
-      "description": "A beautiful and artistic portrait representing the loved one",
-      "imageUrl": "https://picsum.photos/seed/love7/1200/800",
-      "imageHint": "beautiful woman portrait"
+      "description": "A cute cat with sunglasses and roses",
+      "imageUrl": "https://picsum.photos/seed/catlove8/1200/800",
+      "imageHint": "cat sunglasses"
     },
     {
       "id": "flower-decoration",
