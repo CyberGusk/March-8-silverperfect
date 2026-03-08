@@ -1,11 +1,10 @@
-
 {
   "placeholderImages": [
     {
       "id": "silver-perfect-photo",
-      "description": "A cute cat with sunglasses and roses",
-      "imageUrl": "https://picsum.photos/seed/catlove8/1200/800",
-      "imageHint": "cat sunglasses"
+      "description": "A cute cat with a pink rose GIF",
+      "imageUrl": "https://gifdb.com/images/high/cute-cat-with-pink-rose-6q55f5ffvw6g0j04.gif",
+      "imageHint": "cat rose"
     },
     {
       "id": "flower-decoration",

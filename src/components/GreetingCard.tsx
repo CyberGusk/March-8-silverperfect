@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from 'react';
@@ -29,9 +28,10 @@ export function GreetingCard() {
               src={imageUrl}
               alt="Munguntugs"
               fill
+              unoptimized
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               priority
-              data-ai-hint="cat sunglasses"
+              data-ai-hint="cat rose"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent" />
             <div className="absolute bottom-4 left-4 flex gap-2">
