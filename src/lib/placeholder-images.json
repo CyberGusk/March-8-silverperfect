@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "silver-perfect-photo",
+      "description": "A cute cat with sunglasses and roses",
+      "imageUrl": "https://picsum.photos/seed/catlove8/1200/800",
+      "imageHint": "cat sunglasses"
+    },
+    {
+      "id": "flower-decoration",
+      "description": "Soft pink flowers for decoration",
+      "imageUrl": "https://picsum.photos/seed/flowers1/600/400",
+      "imageHint": "pink flowers"
+    }
+  ]
 }
